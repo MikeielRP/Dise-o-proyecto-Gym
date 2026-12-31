@@ -6,7 +6,7 @@
       {
         "id": "c659a1a661f88246",
         "type": "tabs",
-        "dimension": 24.59546925566343,
+        "dimension": 59.70873786407766,
         "children": [
           {
             "id": "31df04d53c89d0d2",
@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SaaS Gyms/Consideraciones generales.md",
+                "file": "SaaS Gyms/Features/Entrenador/3.1 Clientes Asignados.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Consideraciones generales"
+              "title": "3.1 Clientes Asignados"
             },
             "group": "975f6e27090c6444"
           }
@@ -31,7 +31,7 @@
       {
         "id": "cf18c441ddf7cd00",
         "type": "tabs",
-        "dimension": 75.40453074433657,
+        "dimension": 40.29126213592233,
         "children": [
           {
             "id": "9ff5383b9420a317",
@@ -39,7 +39,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "SaaS Gyms/Consideraciones generales.md",
+                "file": "SaaS Gyms/Features/Entrenador/3.1 Clientes Asignados.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -67,7 +67,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de Consideraciones generales"
+              "title": "Gráfico de 3.1 Clientes Asignados"
             },
             "group": "975f6e27090c6444"
           }
@@ -238,8 +238,9 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "9ff5383b9420a317",
+  "active": "31df04d53c89d0d2",
   "lastOpenFiles": [
+    "SaaS Gyms/Consideraciones generales.md",
     "SaaS Gyms/Features/Cliente-Gym Rat/4.5 Mi Progreso.md",
     "SaaS Gyms/Features/Entrenador/3.1 Clientes Asignados.md",
     "SaaS Gyms/Features/Entrenador/3. Entrenador.md",
@@ -253,7 +254,6 @@
     "SaaS Gyms/Features/Cliente-Gym Rat/4.2 Mi Membresía y Pagos.md",
     "SaaS Gyms/Features/Administrador/1.4 Configuraciones.md",
     "SaaS Gyms/Features/Administrador/1.5 Pagos.md",
-    "SaaS Gyms/Consideraciones generales.md",
     "SaaS Gyms/Features/Recepcion/2. Recepcion.md",
     "SaaS Gyms/Features/Recepcion/2.1 Gestión de Clientes.md",
     "SaaS Gyms/Features/Recepcion/2.2 Gestión de Membresías.md",
